@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "account": "demo@example.com",
+    "folder": "INBOX",
+    "subject": "Your profile has been shortlisted",
+    "from": "recruiter@company.com",
+    "to": [
+      "demo@example.com"
+    ],
+    "date": "2025-10-10T12:00:00.000Z",
+    "snippet": "We would like to schedule a technical interview. When are you available?",
+    "body": "Hi, Your resume has been shortlisted. When will be a good time for you to attend the technical interview?",
+    "category": "Interested"
+  },
+  {
+    "id": "2",
+    "account": "demo2@example.com",
+    "folder": "INBOX",
+    "subject": "Monthly newsletter - promotions",
+    "from": "news@service.com",
+    "to": [
+      "demo2@example.com"
+    ],
+    "date": "2025-09-20T09:00:00.000Z",
+    "snippet": "This month's top picks and promos",
+    "body": "Hello! Check our latest products.",
+    "category": "Not Interested"
+  },
+  {
+    "id": "3",
+    "account": "demo@example.com",
+    "folder": "Spam",
+    "subject": "You've won a prize!",
+    "from": "spam@scam.com",
+    "to": [
+      "demo@example.com"
+    ],
+    "date": "2025-08-05T08:00:00.000Z",
+    "snippet": "Claim your prize by sending money...",
+    "body": "Scam content",
+    "category": "Spam"
+  }
+]
